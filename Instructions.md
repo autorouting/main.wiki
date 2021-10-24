@@ -11,3 +11,4 @@ Create an Apache web server on a Linux machine and enable Python CGI. Use OSMNX 
 * networkx
 * osmnx
 * ortools
+* folium (for some of the testing files)
